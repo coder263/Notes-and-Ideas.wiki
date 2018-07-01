@@ -1,0 +1,2 @@
+July 1 Notes
+Today I learned how to use canvases and the coordinates or parameters of a canvas in order to be able to draw on the screen and make a sprite move. I already had knowledge surrounding the relationship between initial values and variables. Variables allow a user to manipulate the initial value upon clicking, touching, dragging, etc. However, today definitely reinforced my knowledge on that. I also learned how to use the camera feature. Some things that I must remember are that the touching and dragging features are different.
