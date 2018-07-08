@@ -10,3 +10,8 @@ We will be learning about for each loops
 *During/After Project:*
 
 Persistent Data- data that persists through database and that persists after app or device is turned off
+RAM- Random access memory 
+
+TinyDB Notes & Memory:
+* On a device info is stored on RAM or Flash
+* On RAM it is stored while the device is turned on while on flash it is stored after the device is turned on
