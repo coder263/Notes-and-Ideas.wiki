@@ -1,8 +1,12 @@
-Before project:
+*Before project:*
+
 IDE- Integrated Development Environment
 SQL- Sequel- System Query Sequel
 We are using tiny TB today to make database
 We will be using location settings for communication purposes
 We will be learning about for each loops  
-During/After Project:
+
+
+*During/After Project:*
+
 Persistent Data- data that persists through database and that persists after app or device is turned off
