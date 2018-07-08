@@ -16,4 +16,8 @@ TinyDB Notes & Memory:
 
 * On a device info is stored on RAM or Flash
 
-* On RAM it is stored while the device is turned on while on flash it is stored after the device is turned on
+* On RAM info is stored while the device is turned on while on flash info is stored after the device is turned off
+
+* RAM is where Variables are stored
+
+* Flash is where database info is stored 
