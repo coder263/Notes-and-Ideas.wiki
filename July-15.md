@@ -1,6 +1,8 @@
 **Notes:**
 
-* a variable can be changed or used within a function or class (then called a method of the class) under the name "var" 
+* a variable can be changed or used within a function or class (then called a property of the class) under the name "var" 
+
+* a variable within a class can be used for all functions (then called methods of a class) within the class but a variable in a function cannot be used for others
 
 * "let" can be used to make a constant 
 
