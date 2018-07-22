@@ -11,4 +11,6 @@
 * insatiate an object from a class... object is instantiated from a class and its constants, variables, DEFS, etc.
 * IBA property is object from UI you can manipulate in code 
 * IBA function is function you can manipulate in class of code
- 
+*single equal sign is for assignment while double is for mathematical operations
+* .image is used to change the image prop of an object in swift
+* /() is used to input value into string 
