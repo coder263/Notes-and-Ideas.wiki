@@ -19,3 +19,4 @@
 * || is used for "or"
 * you can group parts of an if statement with ()
 * += used to increment
+* constant on left, variable on the right
