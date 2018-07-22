@@ -9,4 +9,6 @@
 * class = everything that pertains to type of subject (var inside class works for all of the methods inside the class) 
 * method = function inside of a class
 * insatiate an object from a class... object is instantiated from a class and its constants, variables, DEFS, etc.
+* IBA property is object from UI you can manipulate in code 
+* IBA function is function you can manipulate in class of code
  
