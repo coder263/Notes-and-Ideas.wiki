@@ -14,3 +14,7 @@
 *single equal sign is for assignment while double is for mathematical operations
 * .image is used to change the image prop of an object in swift
 * /() is used to input value into string 
+* if{}, else if{}, and else{} (final else) statements/ branches...stated as separate clauses but one if statement 
+* && is used for "and" 
+* || is used for "or"
+* you can group parts of an if statement with ()
