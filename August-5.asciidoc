@@ -1,19 +1,19 @@
-HTML can collect info through forms <form>
-HTML can display an image with source on left wrapped in text or on top not wrapped... for example <img src="massmind.gif" align="left">
-HTML can make a table using <table border="1">, <td> as columns and <tr> as rows 
-Java can make html make different things 
-You can open java through <script>
-use parseInt() to use numbers on java
-you can make a button into a function by referring to this and thing
-html elements can have names and id/values
-app caching is a method of storing info on the phone for web browser apps using 
+* HTML can collect info through forms <form>
+* HTML can display an image with source on left wrapped in text or on top not wrapped... for example <img src="massmind.gif" align="left">
+* HTML can make a table using <table border="1">, <td> as columns and <tr> as rows 
+* Java can make html make different things 
+* You can open java through <script>
+* use parseInt() to use numbers on java
+* you can make a button into a function by referring to this and thing
+* html elements can have names and id/values
+* app caching is a method of storing info on the phone for web browser apps using 
 CACHE MAINFEST
 ...file...
 
-small embedded computers can use java using node.js
-tiny embedded controllers like Arduino can also use java
-you can put java a event handler, separate file, or separate scripts
-Html initializes objects in document opened by web browser
+* small embedded computers can use java using node.js
+* tiny embedded controllers like Arduino can also use java
+* you can put java a event handler, separate file, or separate scripts
+* Html initializes objects in document opened by web browser
 
 
 
