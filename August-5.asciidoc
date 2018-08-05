@@ -14,6 +14,14 @@ CACHE MAINFEST
 * tiny embedded controllers like Arduino can also use java
 * you can put java a event handler, separate file, or separate scripts
 * Html initializes objects in document opened by web browser
+*css can change look of html elements
+*new css file can be made using <link> in <head> or it can be embedded using <style>
+* css can select by using tag h1, class .destination, id #Vienna
+* classes are reusable but not ids
+*ids override classes, classes override tags, !important overrides ids and classes and tags
+*multiple selectors can be chained using . 
+*nested elements separated with space
+*unrelated selectors can be chained using comma
 
 
 
